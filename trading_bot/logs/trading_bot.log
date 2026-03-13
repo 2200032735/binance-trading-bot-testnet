@@ -1,0 +1,8 @@
+2026-03-13 21:25:39,443 - INFO - Order Request: BTCUSDT BUY MARKET 0.001
+2026-03-13 21:25:40,371 - ERROR - APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-13 21:26:32,661 - INFO - Order Request: BTCUSDT SELL LIMIT 0.001
+2026-03-13 21:26:33,580 - ERROR - APIError(code=-4024): Limit price can't be lower than 68174.57.
+2026-03-13 21:30:07,109 - INFO - Order Request: BTCUSDT BUY MARKET 0.002
+2026-03-13 21:30:08,063 - INFO - Order Response: {'orderId': 12790849504, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ5a6485138857df22f4b90f', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1773417607177}
+2026-03-13 21:31:38,177 - INFO - Order Request: BTCUSDT SELL LIMIT 0.002
+2026-03-13 21:31:39,654 - INFO - Order Response: {'orderId': 12790872728, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ4d6410d36a8dda88674ae2', 'price': '70000.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1773417698436}
